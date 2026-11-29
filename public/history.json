@@ -2281,7 +2281,7 @@
   },
   {
     "id": "daily:2026-11-29:pt:1301",
-    "run_id": "m-cf539606-9b20-4813-8b52-b6642510a9ce",
+    "run_id": "m-f7e9a126-baa5-48f5-b353-03038742118f",
     "apple_id": "1633619845",
     "country": "pt",
     "category": "1301",
@@ -2290,7 +2290,7 @@
     "source": "apple_ids",
     "url": "https://itunes.apple.com/WebObjects/MZStoreServices.woa/ws/charts?cc=pt&g=1301&name=Podcasts&limit=250",
     "requested_limit": 250,
-    "rank": 2,
+    "rank": 1,
     "count": 250,
     "status": "ranked",
     "quality": "comprovado_na_lista",
@@ -2300,8 +2300,8 @@
     "http_status": 200,
     "source_updated_raw": null,
     "date": "2026-11-29",
-    "observed_at_utc": "2026-11-29T00:25:30.255Z",
-    "selected_observation_id": "m-cf539606-9b20-4813-8b52-b6642510a9ce:pt:1301:apple_ids",
+    "observed_at_utc": "2026-11-29T13:55:29.983Z",
+    "selected_observation_id": "m-f7e9a126-baa5-48f5-b353-03038742118f:pt:1301:apple_ids",
     "aggregation": "minimum_observed_rank"
   },
   {
@@ -2331,7 +2331,7 @@
   },
   {
     "id": "daily:2026-11-29:pt:26",
-    "run_id": "m-cf539606-9b20-4813-8b52-b6642510a9ce",
+    "run_id": "m-f7e9a126-baa5-48f5-b353-03038742118f",
     "apple_id": "1633619845",
     "country": "pt",
     "category": "26",
@@ -2340,7 +2340,7 @@
     "source": "apple_ids",
     "url": "https://itunes.apple.com/WebObjects/MZStoreServices.woa/ws/charts?cc=pt&g=26&name=Podcasts&limit=250",
     "requested_limit": 250,
-    "rank": 86,
+    "rank": 65,
     "count": 250,
     "status": "ranked",
     "quality": "comprovado_na_lista",
@@ -2350,8 +2350,8 @@
     "http_status": 200,
     "source_updated_raw": null,
     "date": "2026-11-29",
-    "observed_at_utc": "2026-11-29T00:25:28.670Z",
-    "selected_observation_id": "m-cf539606-9b20-4813-8b52-b6642510a9ce:pt:26:apple_ids",
+    "observed_at_utc": "2026-11-29T13:55:27.987Z",
+    "selected_observation_id": "m-f7e9a126-baa5-48f5-b353-03038742118f:pt:26:apple_ids",
     "aggregation": "minimum_observed_rank"
   }
 ]

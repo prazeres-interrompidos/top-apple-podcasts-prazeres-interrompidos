@@ -13,16 +13,16 @@
   },
   "aggregation": "best_daily_by_country_category",
   "run": {
-    "id": "20261129T130508-b51bd9",
-    "started_at_utc": "2026-11-29T13:05:08.490142+00:00",
+    "id": "20261129T200227-dfc93f",
+    "started_at_utc": "2026-11-29T20:02:27.160454+00:00",
     "trigger": "push",
-    "scheduled_for_lisbon": "2026-11-29T13:00:00+00:00",
-    "workflow_url": "https://github.com/prazeres-interrompidos/top-apple-podcasts-prazeres-interrompidos/actions/runs/46265575685",
+    "scheduled_for_lisbon": "2026-11-29T20:00:00+00:00",
+    "workflow_url": "https://github.com/prazeres-interrompidos/top-apple-podcasts-prazeres-interrompidos/actions/runs/46304203253",
     "coverage_expected": 522,
     "coverage_market_count": 174,
     "status": "partial",
     "scope": "global",
-    "finished_at_utc": "2026-11-29T13:09:29.681246+00:00",
+    "finished_at_utc": "2026-11-29T20:06:48.397302+00:00",
     "errors": 0,
     "empty_lists": 2,
     "ranked_observations": 3,
@@ -46,7 +46,7 @@
     "observations": [
       {
         "id": "daily:2026-11-29:pt:1301",
-        "run_id": "m-cf539606-9b20-4813-8b52-b6642510a9ce",
+        "run_id": "m-f7e9a126-baa5-48f5-b353-03038742118f",
         "apple_id": "1633619845",
         "country": "pt",
         "category": "1301",
@@ -55,7 +55,7 @@
         "source": "apple_ids",
         "url": "https://itunes.apple.com/WebObjects/MZStoreServices.woa/ws/charts?cc=pt&g=1301&name=Podcasts&limit=250",
         "requested_limit": 250,
-        "rank": 2,
+        "rank": 1,
         "count": 250,
         "status": "ranked",
         "quality": "comprovado_na_lista",
@@ -65,8 +65,8 @@
         "http_status": 200,
         "source_updated_raw": null,
         "date": "2026-11-29",
-        "observed_at_utc": "2026-11-29T00:25:30.255Z",
-        "selected_observation_id": "m-cf539606-9b20-4813-8b52-b6642510a9ce:pt:1301:apple_ids",
+        "observed_at_utc": "2026-11-29T13:55:29.983Z",
+        "selected_observation_id": "m-f7e9a126-baa5-48f5-b353-03038742118f:pt:1301:apple_ids",
         "aggregation": "minimum_observed_rank"
       },
       {
@@ -96,7 +96,7 @@
       },
       {
         "id": "daily:2026-11-29:pt:26",
-        "run_id": "m-cf539606-9b20-4813-8b52-b6642510a9ce",
+        "run_id": "m-f7e9a126-baa5-48f5-b353-03038742118f",
         "apple_id": "1633619845",
         "country": "pt",
         "category": "26",
@@ -105,7 +105,7 @@
         "source": "apple_ids",
         "url": "https://itunes.apple.com/WebObjects/MZStoreServices.woa/ws/charts?cc=pt&g=26&name=Podcasts&limit=250",
         "requested_limit": 250,
-        "rank": 86,
+        "rank": 65,
         "count": 250,
         "status": "ranked",
         "quality": "comprovado_na_lista",
@@ -115,13 +115,13 @@
         "http_status": 200,
         "source_updated_raw": null,
         "date": "2026-11-29",
-        "observed_at_utc": "2026-11-29T00:25:28.670Z",
-        "selected_observation_id": "m-cf539606-9b20-4813-8b52-b6642510a9ce:pt:26:apple_ids",
+        "observed_at_utc": "2026-11-29T13:55:27.987Z",
+        "selected_observation_id": "m-f7e9a126-baa5-48f5-b353-03038742118f:pt:26:apple_ids",
         "aggregation": "minimum_observed_rank"
       }
     ]
   },
   "repository": "https://github.com/prazeres-interrompidos/top-apple-podcasts-prazeres-interrompidos",
   "raw_base": "https://raw.githubusercontent.com/prazeres-interrompidos/top-apple-podcasts-prazeres-interrompidos/main/",
-  "built_at_utc": "2026-11-29T13:09:29.687482+00:00"
+  "built_at_utc": "2026-11-29T20:06:48.402239+00:00"
 }
