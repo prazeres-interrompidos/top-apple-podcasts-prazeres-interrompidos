@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "scheduled_for_lisbon": "2026-11-30T20:00:00+00:00",
-  "requested_at_utc": "2026-11-30T20:08:33.337Z",
+  "scheduled_for_lisbon": "2026-12-01T06:00:00+00:00",
+  "requested_at_utc": "2026-12-01T06:00:19.107Z",
   "requested_by": "chatgpt_schedule"
 }
