@@ -13,16 +13,16 @@
   },
   "aggregation": "best_daily_by_country_category",
   "run": {
-    "id": "20261201T130655-95e2c4",
-    "started_at_utc": "2026-12-01T13:06:55.629074+00:00",
+    "id": "20261201T200618-700f7c",
+    "started_at_utc": "2026-12-01T20:06:18.938204+00:00",
     "trigger": "push",
-    "scheduled_for_lisbon": "2026-12-01T13:00:00+00:00",
-    "workflow_url": "https://github.com/prazeres-interrompidos/top-apple-podcasts-prazeres-interrompidos/actions/runs/46652936391",
+    "scheduled_for_lisbon": "2026-12-01T20:00:00+00:00",
+    "workflow_url": "https://github.com/prazeres-interrompidos/top-apple-podcasts-prazeres-interrompidos/actions/runs/46733856591",
     "coverage_expected": 522,
     "coverage_market_count": 174,
     "status": "partial",
     "scope": "global",
-    "finished_at_utc": "2026-12-01T13:11:16.817570+00:00",
+    "finished_at_utc": "2026-12-01T20:10:40.168748+00:00",
     "errors": 0,
     "empty_lists": 2,
     "ranked_observations": 3,
@@ -129,5 +129,5 @@
   },
   "repository": "https://github.com/prazeres-interrompidos/top-apple-podcasts-prazeres-interrompidos",
   "raw_base": "https://raw.githubusercontent.com/prazeres-interrompidos/top-apple-podcasts-prazeres-interrompidos/main/",
-  "built_at_utc": "2026-12-01T13:11:16.826488+00:00"
+  "built_at_utc": "2026-12-01T20:10:40.177133+00:00"
 }
