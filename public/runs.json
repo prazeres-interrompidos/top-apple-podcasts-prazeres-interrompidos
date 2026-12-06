@@ -1,5 +1,37 @@
 [
   {
+    "id": "20261206T060152-8d5be8",
+    "started_at_utc": "2026-12-06T06:01:52.543676+00:00",
+    "trigger": "push",
+    "scheduled_for_lisbon": "2026-12-06T06:00:00+00:00",
+    "workflow_url": "https://github.com/prazeres-interrompidos/top-apple-podcasts-prazeres-interrompidos/actions/runs/47615867661",
+    "coverage_expected": 522,
+    "coverage_market_count": 174,
+    "status": "partial",
+    "scope": "global",
+    "finished_at_utc": "2026-12-06T06:06:13.833200+00:00",
+    "errors": 0,
+    "empty_lists": 2,
+    "ranked_observations": 3,
+    "retention_policy": "daily_best_positions_v1",
+    "collection_summary": {
+      "apple_ids": {
+        "checked": 522,
+        "ranked": 3,
+        "not_found": 518,
+        "empty": 1,
+        "error": 0
+      },
+      "apple_rss": {
+        "checked": 1,
+        "ranked": 0,
+        "not_found": 0,
+        "empty": 1,
+        "error": 0
+      }
+    }
+  },
+  {
     "id": "20261205T200120-e0104b",
     "started_at_utc": "2026-12-05T20:01:20.516419+00:00",
     "trigger": "push",
