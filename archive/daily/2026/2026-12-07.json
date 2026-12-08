@@ -5,7 +5,7 @@
   "observations": [
     {
       "id": "daily:2026-12-07:pt:1301",
-      "run_id": "m-b56d6460-131a-480e-b1a7-56b65ba8cc7d",
+      "run_id": "m-a8a6120d-489c-4a47-8b71-9528aa5f3211",
       "apple_id": "1633619845",
       "country": "pt",
       "category": "1301",
@@ -14,7 +14,7 @@
       "source": "apple_ids",
       "url": "https://itunes.apple.com/WebObjects/MZStoreServices.woa/ws/charts?cc=pt&g=1301&name=Podcasts&limit=250",
       "requested_limit": 250,
-      "rank": 12,
+      "rank": 11,
       "count": 250,
       "status": "ranked",
       "quality": "comprovado_na_lista",
@@ -24,8 +24,8 @@
       "http_status": 200,
       "source_updated_raw": null,
       "date": "2026-12-07",
-      "observed_at_utc": "2026-12-07T10:32:04.646Z",
-      "selected_observation_id": "m-b56d6460-131a-480e-b1a7-56b65ba8cc7d:pt:1301:apple_ids",
+      "observed_at_utc": "2026-12-07T16:35:28.459Z",
+      "selected_observation_id": "m-a8a6120d-489c-4a47-8b71-9528aa5f3211:pt:1301:apple_ids",
       "aggregation": "minimum_observed_rank"
     },
     {
