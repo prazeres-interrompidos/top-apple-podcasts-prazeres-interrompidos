@@ -3724,7 +3724,7 @@
   },
   {
     "id": "daily:2026-12-16:pt:26",
-    "run_id": "20261216T060635-5c3ac2",
+    "run_id": "20261216T200111-546425",
     "apple_id": "1633619845",
     "country": "pt",
     "country_name": "Portugal",
@@ -3734,7 +3734,7 @@
     "source": "apple_ids",
     "url": "https://itunes.apple.com/WebObjects/MZStoreServices.woa/ws/charts?cc=pt&g=26&name=Podcasts&limit=250",
     "requested_limit": 250,
-    "rank": 164,
+    "rank": 123,
     "count": 250,
     "status": "ranked",
     "quality": "comprovado_na_lista",
@@ -3743,10 +3743,10 @@
     "parser_version": 1,
     "http_status": 200,
     "source_updated_raw": null,
-    "observed_at_utc": "2026-12-16T06:06:37.188341+00:00",
-    "observed_at_lisbon": "2026-12-16T06:06:37.188341+00:00",
+    "observed_at_utc": "2026-12-16T20:01:12.670656+00:00",
+    "observed_at_lisbon": "2026-12-16T20:01:12.670656+00:00",
     "date": "2026-12-16",
-    "selected_observation_id": "20261216T060635-5c3ac2:pt:26:apple_ids",
+    "selected_observation_id": "20261216T200111-546425:pt:26:apple_ids",
     "aggregation": "minimum_observed_rank"
   }
 ]
