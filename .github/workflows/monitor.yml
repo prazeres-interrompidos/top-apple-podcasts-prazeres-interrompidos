@@ -1,19 +1,9 @@
 name: Monitorização Apple Podcasts três vezes por dia
 on:
-  schedule:
-    - cron: '0 6,13,20 * * *'
-      timezone: Europe/Lisbon
-    # Check throughout the day so a missed collection can still be recovered later.
-    # Completed slots and checks before 06:00 never consult Apple.
-    - cron: '17,47 * * * *'
-      timezone: Europe/Lisbon
   push:
     branches: [main]
     paths:
-      - '.github/workflows/monitor.yml'
       - 'collection-request.json'
-      - 'scripts/**'
-      - 'tests/**'
   workflow_dispatch:
 permissions:
   contents: write
