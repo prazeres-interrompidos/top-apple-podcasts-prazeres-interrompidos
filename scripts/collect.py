@@ -226,8 +226,8 @@ def update_daily_archive(root, observations):
                     'observations': daily_best(existing + positions)})
 
 
-def import_manual_records(root=ROOT):
-    """Merge verified one-click Apple positions; never import source response lists."""
+def read_manual_records():
+    """Return verified manual positions, or None if the complete export failed."""
     rows = []
     cursor = None
     visited = set()
@@ -264,8 +264,7 @@ def import_manual_records(root=ROOT):
                 rows.append({key: value for key, value in row.items() if key in POSITION_FIELDS})
             cursor = payload.get('cursor')
             if cursor is None:
-                update_daily_archive(root, rows)
-                return len(daily_best(rows))
+                return daily_best(rows)
             if not isinstance(cursor, str) or len(cursor) > 2000 or cursor in visited:
                 raise ValueError('Invalid manual archive cursor')
             visited.add(cursor)
@@ -273,7 +272,15 @@ def import_manual_records(root=ROOT):
     except Exception:
         # A temporary manual-archive outage cannot erase records or stop the Apple checks.
         print('Arquivo manual indisponível; os registos existentes foram preservados.', flush=True)
+        return None
+
+
+def import_manual_records(root=ROOT):
+    rows = read_manual_records()
+    if rows is None:
         return 0
+    update_daily_archive(root, rows)
+    return len(rows)
 
 
 def save_run(path, run, root=ROOT):
