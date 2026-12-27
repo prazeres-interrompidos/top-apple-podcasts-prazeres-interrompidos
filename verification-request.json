@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "mode": "verify_improvements",
-  "scheduled_for_lisbon": "2026-12-27T03:00:00+00:00",
-  "requested_at_utc": "2026-12-27T03:00:18.646Z",
+  "scheduled_for_lisbon": "2026-12-27T06:00:00+00:00",
+  "requested_at_utc": "2026-12-27T06:01:49.146Z",
   "requested_by": "chatgpt_schedule"
 }
