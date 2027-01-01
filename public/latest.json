@@ -18,12 +18,12 @@
   },
   "aggregation": "best_daily_by_country_category",
   "run": {
-    "id": "20270101T150050-e5b4ca",
-    "started_at_utc": "2027-01-01T15:00:50.740366+00:00",
-    "finished_at_utc": "2027-01-01T15:05:13.245635+00:00",
+    "id": "20270101T230427-897f5f",
+    "started_at_utc": "2027-01-01T23:04:27.141127+00:00",
+    "finished_at_utc": "2027-01-01T23:08:49.745856+00:00",
     "trigger": "push",
-    "scheduled_for_lisbon": "2027-01-01T15:00:00+00:00",
-    "workflow_url": "https://github.com/prazeres-interrompidos/top-apple-podcasts-prazeres-interrompidos/actions/runs/53155532953",
+    "scheduled_for_lisbon": "2027-01-01T23:00:00+00:00",
+    "workflow_url": "https://github.com/prazeres-interrompidos/top-apple-podcasts-prazeres-interrompidos/actions/runs/53213565407",
     "coverage_expected": 522,
     "coverage_market_count": 174,
     "status": "partial",
@@ -78,7 +78,7 @@
       },
       {
         "id": "daily:2027-01-01:pt:1482",
-        "run_id": "20270101T150050-e5b4ca",
+        "run_id": "20270101T230427-897f5f",
         "apple_id": "1633619845",
         "country": "pt",
         "country_name": "Portugal",
@@ -88,7 +88,7 @@
         "source": "apple_ids",
         "url": "https://itunes.apple.com/WebObjects/MZStoreServices.woa/ws/charts?cc=pt&g=1482&name=Podcasts&limit=250",
         "requested_limit": 250,
-        "rank": 30,
+        "rank": 28,
         "count": 250,
         "status": "ranked",
         "quality": "comprovado_na_lista",
@@ -97,15 +97,15 @@
         "parser_version": 1,
         "http_status": 200,
         "source_updated_raw": null,
-        "observed_at_utc": "2027-01-01T15:00:51.025774+00:00",
-        "observed_at_lisbon": "2027-01-01T15:00:51.025774+00:00",
+        "observed_at_utc": "2027-01-01T23:04:27.453207+00:00",
+        "observed_at_lisbon": "2027-01-01T23:04:27.453207+00:00",
         "date": "2027-01-01",
-        "selected_observation_id": "20270101T150050-e5b4ca:pt:1482:apple_ids",
+        "selected_observation_id": "20270101T230427-897f5f:pt:1482:apple_ids",
         "aggregation": "minimum_observed_rank"
       }
     ]
   },
   "repository": "https://github.com/prazeres-interrompidos/top-apple-podcasts-prazeres-interrompidos",
   "raw_base": "https://raw.githubusercontent.com/prazeres-interrompidos/top-apple-podcasts-prazeres-interrompidos/main/",
-  "built_at_utc": "2027-01-01T15:05:13.260774+00:00"
+  "built_at_utc": "2027-01-01T23:08:49.756020+00:00"
 }
